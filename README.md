@@ -57,3 +57,33 @@ It is a practical beginner-level Data Analytics portfolio project.
 Author
 
 Created as a Data Analytics learning project.
+
+Data Visualizations
+
+1. Yearly Layoffs
+
+"Yearly Layoffs" (images/yearly_layoffs.png)
+
+2. Top 10 Companies
+
+"Top Companies" (images/top_companies.png)
+
+3. Top 10 Industries
+
+"Top Industries" (images/top_industries.png)
+
+4. Top 10 Countries
+
+"Top Countries" (images/top_countries.png)
+
+5. Monthly Layoffs Trend
+
+"Monthly Trend" (images/monthly_trend.png)
+
+6. Funding Stage Analysis
+
+"Funding Stage" (images/funding_stage.png)
+
+7. Correlation Heatmap
+
+"Correlation Heatmap" (images/correlation_heatmap.png)
